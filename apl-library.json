@@ -1,20 +1,20 @@
 {
-  "name": "bpemb",
-  "package": "bpemb",
-  "version": "1.0.0",
-  "title": "مكتبة bpemb — مكتبة bpemb للغة APL للغة APL",
-  "description": "مكتبة bpemb للغة APL. كلمات عربية للغة APL تلف حزمة bpemb.",
-  "entry": "bpemb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bpemb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bpemb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bpemb"
+ "name": "bpemb",
+ "package": "bpemb",
+ "version": "1.0.0",
+ "title": "مكتبة bpemb للغة APL",
+ "description": "مكتبة bpemb للغة APL. كلمات عربية للغة APL تلف حزمة bpemb.",
+ "entry": "bpemb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bpemb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bpemb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bpemb"
 }
