@@ -3,7 +3,7 @@
  "package": "bpemb",
  "version": "1.0.0",
  "title": "مكتبة bpemb للغة APL",
- "description": "مكتبة bpemb للغة APL. كلمات عربية للغة APL تلف حزمة bpemb.",
+ "description": "تضمينات BPE لـ 275 لغة بأسماء عربية: معالجة النص وأحجام المفردات المتاحة.",
  "entry": "bpemb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
